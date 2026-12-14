@@ -2,7 +2,7 @@
 
 **AI / Machine Learning Engineer** building Computer Vision, NLP and multimodal AI systems, and taking them from raw data to deployed APIs. I care about the parts that make a model useful: clean data, honest evaluation, and reliable behavior in real time.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-kaunain--hussain-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kaunain-hussain)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kaunain%20Hussain%20Turi-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kaunain-hussain-turi-884108362)
 [![Email](https://img.shields.io/badge/Email-kaunainali669%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:kaunainali669@gmail.com)
 
 - 💼 Machine Learning Intern at **Techverse**: recommendation systems, data pipelines and model deployment
@@ -69,8 +69,8 @@ Real-time hand-gesture recognition that controls system volume and screen bright
 
 ## Certifications
 
-Supervised Machine Learning: Regression & Classification (Coursera) · Robotics Specialization (Coursera) · Generative AI for Everyone (Coursera) · Prompt Engineering for AI Applications (Alison) · AI Literacy (LinkedIn Learning) · Intro to Networking (Cisco NetAcad)
+AI For Everyone (DeepLearning.AI) · Supervised Machine Learning: Regression & Classification (Coursera) · Generative AI for Everyone (Coursera) · Modern Robotics: Foundations of Robot Motion (Northwestern University) · Robotics Specialization (Coursera) · Introduction to Artificial Intelligence (LinkedIn Learning) · Prompt Engineering for AI Applications (Alison) · Speak English Professionally (Georgia Tech) · Introduction to Networking (Cisco Networking Academy)
 
 ## Get in touch
 
-Working on computer vision, NLP or multimodal AI? Message me on [LinkedIn](https://www.linkedin.com/in/kaunain-hussain) or email [kaunainali669@gmail.com](mailto:kaunainali669@gmail.com).
+Working on computer vision, NLP or multimodal AI? Message me on [LinkedIn](https://www.linkedin.com/in/kaunain-hussain-turi-884108362) or email [kaunainali669@gmail.com](mailto:kaunainali669@gmail.com).
